@@ -4,4 +4,4 @@
 
 <h2>I need to make a javascript version</h2>
 
-(Also I used netbeans)
+(Also I used netbeans to create the ui)
